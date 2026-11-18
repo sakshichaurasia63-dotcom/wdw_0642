@@ -6,7 +6,7 @@
     <title>Assignment 13 : Rowspan and Colspan (TIMETABLE)</title>
 </head>
 <body>
-     <table>
+     <table BORDER="1" CELLPADDING="8" CELLSPACING="0">
         <caption>Weekly Timetable</caption>
         <tr>
             <th>Day</th>
@@ -14,9 +14,21 @@
             <th>10-11</th>
             <th>11-12</th>
         </tr>
-        <tr>
+        <tr align="center">
             <td>Mon</td>
             <td>Maths</td>
             <td>HTML</td>
+              <td rowspan="2">Web Lab</td>
+        </tr>
+        <tr ALIGN="CENTER">
+            <td>Tue</td>
+            <td>DBMS</td>
+            <td>OS</td>
+        </tr>
+        <tr ALIGN="CENTER">
+            <td>Wed</td>
+            <td colspan="3">Seminar</td>
+        </tr>
+    </table>
 </body>
 </html>
